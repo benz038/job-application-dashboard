@@ -1,5 +1,53 @@
 [
   {
+    "id": "8b9040ba-ad89-42d7-877b-2ee6790ffc7e",
+    "company": "Nice",
+    "role": "Software Engineer 2",
+    "date": "2026-12-01",
+    "status": "Applied",
+    "source": "Career site",
+    "url": "https://job-boards.greenhouse.io/nice/jobs/5044592101?utm_source=chatgpt.com",
+    "notes": "",
+    "createdAt": "2026-12-01T20:00:53.327Z",
+    "updatedAt": "2026-12-01T20:00:53.327Z"
+  },
+  {
+    "id": "c7ead594-4424-4234-8094-77f19500a57a",
+    "company": "project44",
+    "role": "Software Engineer 2",
+    "date": "2026-12-01",
+    "status": "Applied",
+    "source": "Career site",
+    "url": "https://job-boards.greenhouse.io/project44/jobs/7771208?utm_source=chatgpt.com",
+    "notes": "",
+    "createdAt": "2026-12-01T19:52:07.974Z",
+    "updatedAt": "2026-12-01T19:52:07.974Z"
+  },
+  {
+    "id": "874c6e1e-b57b-44fa-a531-b64012b22691",
+    "company": "Zimperium",
+    "role": "Software Engineer",
+    "date": "2026-12-01",
+    "status": "Applied",
+    "source": "Career site",
+    "url": "https://jobs.lever.co/zimperium/6b50bb8b-2a86-4e93-8c17-39b66f3e0789/apply",
+    "notes": "",
+    "createdAt": "2026-12-01T19:45:51.660Z",
+    "updatedAt": "2026-12-01T19:45:51.660Z"
+  },
+  {
+    "id": "8d4b00eb-262d-466e-a2f1-6c2b85488d1b",
+    "company": "amazon",
+    "role": "Software Engineer 2",
+    "date": "2026-12-01",
+    "status": "Applied",
+    "source": "Referral",
+    "url": "https://www.amazon.jobs/en-gb/jobs/10609505/software-development-engineer-ii-fai-asset-creation-technology-fact",
+    "notes": "Recruiter reached via linkedin",
+    "createdAt": "2026-12-01T18:21:13.033Z",
+    "updatedAt": "2026-12-01T18:21:13.033Z"
+  },
+  {
     "id": "b79f3fa9-9ee0-49b1-8a37-4bf0ade44233",
     "company": "Meesho",
     "role": "Software Engineer 2",
